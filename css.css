@@ -1,0 +1,56 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #0f172a;
+    color: white;
+}
+
+/* Status Banner */
+.status-banner {
+    background-color: #22c55e;
+    padding: 15px;
+    font-weight: bold;
+
+    /* Animation applied */
+    animation-name: pulse;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+}
+
+/* Keyframes */
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.6;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Services Layout */
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+/* Service Boxes */
+.service-box {
+    background-color: #1e293b;
+    padding: 20px;
+    width: 200px;
+    border-radius: 10px;
+
+    /* Transition for smooth hover */
+    transition: all 0.3s ease;
+}
+
+/* Hover Effects */
+.service-box:hover {
+    transform: scale(1.1) rotate(3deg);
+    background-color: #3b82f6;
+}
